@@ -155,6 +155,121 @@
     {
       background-color: green;
     }
+    
+/* Responsive Design */
+
+/* Tablet */
+@media screen and (max-width: 768px)
+{
+    .main-layout
+    {
+        flex-direction: column;
+    }
+
+    .sidebar-menu
+    {
+        width: auto;
+        border-right: none;
+        border-bottom: 1px solid gray;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 5px;
+    }
+
+    .sidebar-menu p
+    {
+        margin: 0;
+    }
+
+    .content-area
+    {
+        padding: 15px;
+    }
+
+    .video-box
+    {
+        max-width: 100%;
+    }
+}
+
+
+/* Mobile */
+@media screen and (max-width: 600px)
+{
+    .nav-bar
+    {
+        padding: 15px;
+    }
+
+    .main-layout
+    {
+        flex-direction: column;
+    }
+
+    .sidebar-menu
+    {
+        width: auto;
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        padding: 10px;
+    }
+
+    .sidebar-menu a
+    {
+        text-align: center;
+        padding: 10px 5px;
+    }
+
+    .content-area
+    {
+        padding: 12px;
+    }
+
+    .header-box,
+    .schedule-box,
+    .video-box
+    {
+        padding: 12px;
+    }
+
+    .stats-group
+    {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .stat-item
+    {
+        font-size: 13px;
+    }
+
+    .video-player
+    {
+        height: 200px;
+    }
+
+    .button-group
+    {
+        flex-wrap: wrap;
+    }
+
+    .btn
+    {
+        flex: 1;
+        padding: 10px;
+    }
+
+    h2
+    {
+        font-size: 22px;
+    }
+
+    h3
+    {
+        font-size: 18px;
+    }
+}
+
   </style>
 </head>
 <body>
