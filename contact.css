@@ -129,3 +129,119 @@ footer {
     text-align: center;
     padding: 20px;
 }
+
+@media screen and (max-width: 768px)
+{
+    header
+    {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+
+    nav
+    {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    nav a
+    {
+        margin-left: 0;
+    }
+
+    .hero
+    {
+        padding: 45px 15px;
+    }
+
+    .hero h1
+    {
+        font-size: 32px;
+    }
+
+    .contact-container
+    {
+        gap: 20px;
+        padding: 35px 20px;
+    }
+
+    .form-box, .about-box
+    {
+        min-width: 250px;
+        padding: 25px;
+    }
+}
+
+
+@media screen and (max-width: 600px)
+{
+    header
+    {
+        padding: 15px;
+    }
+
+    header h2
+    {
+        font-size: 22px;
+    }
+
+    nav
+    {
+        gap: 10px;
+    }
+
+    nav a
+    {
+        font-size: 13px;
+    }
+
+    .hero
+    {
+        padding: 35px 15px;
+    }
+
+    .hero h1
+    {
+        font-size: 26px;
+    }
+
+    .hero p
+    {
+        font-size: 14px;
+        line-height: 1.6;
+    }
+
+    .contact-container
+    {
+        flex-direction: column;
+        padding: 25px 15px;
+        gap: 20px;
+    }
+
+    .form-box, .about-box
+    {
+        width: 100%;
+        min-width: 0;
+        box-sizing: border-box;
+        padding: 20px;
+    }
+
+    .form-box h2, .about-box h2
+    {
+        font-size: 21px;
+    }
+
+    .field-group input, .field-group textarea
+    {
+        font-size: 14px;
+    }
+
+    footer
+    {
+        padding: 15px;
+        font-size: 14px;
+    }
+}
