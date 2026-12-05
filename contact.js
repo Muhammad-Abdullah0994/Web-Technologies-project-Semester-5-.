@@ -1,4 +1,4 @@
-// Small interactive feature for the contact form
+
 document.getElementById('contactForm').addEventListener('submit', function(event) {
     event.preventDefault(); // Prevents page from actually reloading
     
@@ -8,6 +8,6 @@ document.getElementById('contactForm').addEventListener('submit', function(event
     feedbackElement.style.color = "green";
     feedbackElement.textContent = "Thank you, " + nameInput + "! Your message has been sent successfully.";
     
-    // Clear form inputs
+    // Clear form input
     document.getElementById('contactForm').reset();
 });
