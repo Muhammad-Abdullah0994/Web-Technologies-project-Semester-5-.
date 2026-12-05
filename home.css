@@ -1,3 +1,9 @@
+
+*
+{
+    box-sizing: border-box;
+}
+
 body 
 {
     margin: 0;
@@ -14,18 +20,28 @@ header
     display: flex;
     justify-content: space-between;
     align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
 }
 
 header h2 
 {
     color: gold;
+    margin: 0;
+}
+
+nav 
+{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
 }
 
 nav a 
 {
     color: white;
-    margin-left: 20px;
     font-weight: bold;
+    text-decoration: none;
 }
 
 nav a:hover 
@@ -80,6 +96,7 @@ nav a:hover
     padding: 14px 28px;
     font-weight: bold;
     border-radius: 5px;
+    text-decoration: none;
 }
 
 .button:hover 
@@ -99,6 +116,7 @@ nav a:hover
 {
     width: 260px;
     height: 260px;
+    max-width: 100%;
     border-radius: 50%;
     object-fit: cover;
     border: 4px solid gold;
@@ -117,7 +135,7 @@ nav a:hover
     color: gold;
     font-weight: bold;
     font-size: 14px;
-    margin: 10px ;
+    margin: 10px;
 }
 
 .welcome 
@@ -135,6 +153,7 @@ nav a:hover
 .welcome p 
 {
     color: darkblue;
+    line-height: 1.6;
 }
 
 footer 
@@ -143,4 +162,95 @@ footer
     color: white;
     text-align: center;
     padding: 20px;
+}
+
+
+/* Tablet Responsive */
+
+@media screen and (max-width: 768px)
+{
+    header
+    {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav
+    {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero
+    {
+        padding: 40px 25px;
+        gap: 25px;
+    }
+
+    .hero h1
+    {
+        font-size: 32px;
+    }
+
+    .profile-pic
+    {
+        width: 220px;
+        height: 220px;
+    }
+}
+
+
+/* Mobile Responsive */
+
+@media screen and (max-width: 600px)
+{
+    header
+    {
+        padding: 20px 10px;
+    }
+
+    nav
+    {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+
+    .hero
+    {
+        flex-direction: column;
+        text-align: center;
+        padding: 40px 20px;
+    }
+
+    .hero-text
+    {
+        width: 100%;
+    }
+
+    .hero h1
+    {
+        font-size: 28px;
+    }
+
+    .hero-image
+    {
+        width: 100%;
+    }
+
+    .profile-pic
+    {
+        width: 200px;
+        height: 200px;
+    }
+
+    .welcome
+    {
+        padding: 35px 15px;
+    }
+
+    footer
+    {
+        padding: 15px;
+    }
 }
